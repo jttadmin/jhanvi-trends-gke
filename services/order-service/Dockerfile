@@ -1,5 +1,5 @@
 # Stages: deps -> test (docker build --target test .) | deps -> build -> runtime (default target)
-FROM maven:3.9-eclipse-temurin-26 AS deps
+FROM maven:3.10.0-eclipse-temurin-27 AS deps
 WORKDIR /src
 COPY pom.xml .
 RUN mvn -B -q dependency:go-offline
