@@ -1,6 +1,6 @@
-fastapi==0.163.2
-uvicorn[standard]==0.54.0
-pymongo==4.20.0
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+pymongo==4.20.2
 prometheus-client==0.26.0
-opentelemetry-distro==0.66b2
-opentelemetry-exporter-otlp==1.45.2
+opentelemetry-distro==0.67b1
+opentelemetry-exporter-otlp==1.46.1
